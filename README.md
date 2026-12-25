@@ -16,7 +16,9 @@ This is a C++23 library providing classes for mathematical objects like vectors,
 - [Usage](#usage)
     - [Download and install](#download-and-install)
     - [Uninstall](#uninstall)
-    - [CMake](#cmake)
+    - [Add to your project](#add-to-your-project)
+        - [Statically](#statically)
+        - [Dynamically](#dynamically)
     - [Include](#include)
     - [Environment](#environment)
 - [Documentation](#documentation)
@@ -57,9 +59,9 @@ make install
 make uninstall
 ```
 
-### CMake
+### Add to your project
 
-Add the library to your project:
+#### Statically
 
 ```cmake
 find_package(tbaricault_math REQUIRED)
@@ -68,6 +70,18 @@ target_link_libraries(
     my_target
     PRIVATE
         tbaricault::math
+)
+```
+
+#### Dynamically
+
+```cmake
+find_package(tbaricault_math REQUIRED)
+
+target_link_libraries(
+    my_target
+    PRIVATE
+        tbaricault::math_shared
 )
 ```
 
